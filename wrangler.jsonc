@@ -36,6 +36,6 @@
         "WRANGLER_SEND_METRICS": "false",
         "COREPACK_INTEGRITY_KEYS": "0",
         "NODE_VERSION": "24.23.0",
-        "PNPM_VERSION": "10.17.1"
+        "PNPM_VERSION": "12.26.0"
     }
 }

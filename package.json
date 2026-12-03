@@ -1,6 +1,6 @@
 {
     "name": "next-start",
-    "version": "16.0.1",
+    "version": "16.0.2",
     "type": "module",
     "private": true,
     "config": {
@@ -32,7 +32,7 @@
     "dependencies": {
         "consola": "^3.4.2",
         "dotenv": "^18.0.10",
-        "lucide-react": "^1.87.0",
+        "lucide-react": "^1.86.0",
         "next": "16.4.6",
         "react-dom": "^19.3.1",
         "react": "^19.3.1",
@@ -41,11 +41,11 @@
         "twistail-utils": "^0.11.0"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.10",
+        "@biomejs/biome": "^2.6.0",
         "@cloudflare/workers-types": "^5.20261201.1",
         "@opennextjs/cloudflare": "~1.20.19",
         "@tailwindcss/postcss": "^4.3.5",
-        "@types/node": "^26.6.11",
+        "@types/node": "^24.19.4",
         "@types/react-dom": "^19.3.0",
         "@types/react": "^19.3.3",
         "npm-check-updates": "^23.1.1",
@@ -58,12 +58,5 @@
     "engines": {
         "node": ">=24.23.0"
     },
-    "packageManager": "pnpm@10.22.0",
-    "pnpm": {
-        "onlyBuiltDependencies": [
-            "@biomejs/biome",
-            "esbuild",
-            "sharp"
-        ]
-    }
+    "packageManager": "pnpm@12.26.0"
 }

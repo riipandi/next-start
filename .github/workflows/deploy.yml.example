@@ -22,7 +22,7 @@ jobs:
       - name: Run actions/setup-sdk@local
         uses: ./.github/setup-sdk
         with:
-          nodeVersion: lts/*
+          nodeVersion: 24.23.0
 
       - name: Install dependencies
         if: ${{ env.PNPM_CACHED }} != 'true'

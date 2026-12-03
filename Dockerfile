@@ -3,7 +3,7 @@
 # Arguments with default value (for build).
 ARG PLATFORM=linux/amd64
 ARG DISTROLESS_TAG=nonroot
-ARG NODE_VERSION=22
+ARG NODE_VERSION=24
 
 # ------------------------------------------------------------------------------
 # Base image with pnpm package manager.
@@ -11,7 +11,7 @@ ARG NODE_VERSION=22
 FROM --platform=${PLATFORM} node:${NODE_VERSION}-trixie AS base
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0 COREPACK_INTEGRITY_KEYS=0 PNPM_HOME="/pnpm"
 ENV CI=true LEFTHOOK=0 PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=true PATH="$PNPM_HOME:$PATH"
-RUN corepack enable && corepack prepare pnpm@latest-10 --activate
+RUN corepack enable && corepack prepare pnpm@12.26.0 --activate
 
 # Add tini for signal handling and zombie reaping
 RUN set -eux; \

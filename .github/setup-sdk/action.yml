@@ -10,10 +10,11 @@ inputs:
   nodeVersion:
     description: 'Specify Nodejs version'
     required: false
-    default: '22'
+    default: '24.23.0'
   pnpmVersion:
     description: 'Specify pnpm version'
     required: false
+    default: '12.26.0'
   denoVersion:
     description: 'Specify Deno version'
     required: false
