@@ -29,13 +29,13 @@
     },
     "placement": {
         "mode": "smart"
-    },
-    "vars": {
-        /* Build -> Variables and secrets */
-        "NEXT_TELEMETRY_DISABLED": "1",
-        "WRANGLER_SEND_METRICS": "false",
-        "COREPACK_INTEGRITY_KEYS": "0",
-        "NODE_VERSION": "24.23.0",
-        "PNPM_VERSION": "12.26.0"
     }
+    /* Build -> Variables and secrets */
+    // "vars": {
+    //     "NEXT_TELEMETRY_DISABLED": "1",
+    //     "WRANGLER_SEND_METRICS": "false",
+    //     "COREPACK_INTEGRITY_KEYS": "0",
+    //     "NODE_VERSION": "24.23.0",
+    //     "PNPM_VERSION": "12.26.0"
+    // }
 }
