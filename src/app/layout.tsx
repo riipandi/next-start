@@ -1,6 +1,5 @@
 /* Import the CSS files */
 import '../styles/global.css'
-
 import type { Metadata } from 'next'
 import { JetBrains_Mono, Mona_Sans } from 'next/font/google'
 import { cn } from 'twistail-utils'

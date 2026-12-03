@@ -1,0 +1,54 @@
+{
+    "$schema": "./node_modules/oxfmt/configuration_schema.json",
+    "endOfLine": "lf",
+    "useTabs": false,
+    "tabWidth": 2,
+    "printWidth": 100,
+    "insertFinalNewline": true,
+    "singleQuote": true,
+    "jsxSingleQuote": false,
+    "semi": false,
+    "bracketSpacing": true,
+    "trailingComma": "es5",
+    "overrides": [
+        {
+            "files": ["*.json", "*.jsonc"],
+            "options": { "tabWidth": 4, "trailingComma": "none" }
+        },
+        {
+            "files": ["*.css"],
+            "options": { "tabWidth": 4, "singleQuote": false }
+        }
+    ],
+    "sortImports": {
+        "order": "asc",
+        "groups": [["builtin", "external"], ["internal"], ["parent", "sibling", "index"]],
+        "internalPattern": ["#/"],
+        "partitionByComment": false,
+        "partitionByNewline": false,
+        "newlinesBetween": false,
+        "ignoreCase": true
+    },
+    "sortTailwindcss": {
+        "stylesheet": "./src/styles/global.css",
+        "functions": ["cn", "cx", "tv"]
+    },
+    "sortPackageJson": {
+        "sortScripts": false
+    },
+    "ignorePatterns": [
+        ".next",
+        ".open-next",
+        ".wrangler",
+        "out",
+        "dist",
+        "next-env.d.ts",
+        "cloudflare-env.d.ts",
+        "**/*.md",
+        "**/*.mdx",
+        "**/*.yml",
+        "**/*.yaml",
+        "**/*.toml",
+        "/public/**"
+    ]
+}

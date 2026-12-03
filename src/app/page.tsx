@@ -26,14 +26,14 @@ export default function Page() {
     <div className="flex min-h-screen flex-col bg-white text-neutral-900 dark:bg-[#0c0c0c] dark:text-neutral-100">
       <header className="border-b border-black/10 dark:border-white/10">
         <div className={`${container} flex h-16 items-center gap-2 font-semibold`}>
-          <Rocket className="size-5 text-[#b5573a] dark:text-[#d9825f]" aria-hidden />
+          <Rocket className="size-5 text-primary-foreground" aria-hidden />
           Next Start
         </div>
       </header>
 
       <main className={`${container} flex flex-1 flex-col justify-center gap-16 py-24`}>
         <section className="space-y-5">
-          <p className="text-xs font-medium tracking-widest text-[#b5573a] uppercase dark:text-[#d9825f]">
+          <p className="text-xs font-medium tracking-widest text-primary-foreground uppercase">
             Next.js template
           </p>
           <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
@@ -46,7 +46,7 @@ export default function Page() {
           <Link
             href="https://github.com/riipandi/next-start"
             newTab
-            className="inline-block rounded-md bg-[#b5573a] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#c8643f]"
+            className="inline-block rounded-md bg-primary px-5 py-3 text-sm font-medium text-on-primary transition-colors hover:bg-primary-highlighted"
           >
             Get Source Code
           </Link>

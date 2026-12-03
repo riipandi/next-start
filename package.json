@@ -1,11 +1,8 @@
 {
     "name": "next-start",
-    "version": "16.0.2",
-    "type": "module",
+    "version": "16.1.0",
     "private": true,
-    "config": {
-        "image": "ghcr.io/riipandi/next-start"
-    },
+    "type": "module",
     "scripts": {
         "dev": "next dev",
         "build": "next build",
@@ -22,9 +19,9 @@
         "postbuild": "cp -r public .next/standalone/ && cp -r .next/static .next/standalone/.next/",
         "cleanup": "pnpm dlx del-cli .{next,open-next,wrangler} out",
         "update-deps": "npm-check-updates",
-        "format": "biome format . --write",
-        "lint": "biome lint . --write",
-        "check": "biome check . --write",
+        "format": "oxfmt --write .",
+        "lint": "oxlint --fix .",
+        "check": "oxfmt --check && oxlint",
         "preview": "wrangler dev",
         "deploy": "wrangler deploy",
         "typecheck": "tsc -b"
@@ -34,26 +31,31 @@
         "dotenv": "^18.0.10",
         "lucide-react": "^1.86.0",
         "next": "16.4.6",
-        "react-dom": "^19.3.1",
         "react": "^19.3.1",
+        "react-dom": "^19.3.1",
         "std-env": "^4.3.0",
         "tailwind-variants": "^4.1.0",
         "twistail-utils": "^0.11.0"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.0",
         "@cloudflare/workers-types": "^5.20261201.1",
         "@opennextjs/cloudflare": "~1.20.19",
         "@tailwindcss/postcss": "^4.3.5",
         "@types/node": "^24.19.4",
-        "@types/react-dom": "^19.3.0",
         "@types/react": "^19.3.3",
+        "@types/react-dom": "^19.3.0",
         "npm-check-updates": "^23.1.1",
-        "postcss-load-config": "^6.0.1",
+        "oxfmt": "^0.80.0",
+        "oxlint": "^1.96.0",
+        "oxlint-tsgolint": "^7.0.2009",
         "postcss": "^8.5.34",
+        "postcss-load-config": "^6.0.1",
         "tailwindcss": "^4.3.5",
         "typescript": "~5.9.2",
         "wrangler": "^4.170.0"
+    },
+    "config": {
+        "image": "ghcr.io/riipandi/next-start"
     },
     "engines": {
         "node": ">=24.23.0"

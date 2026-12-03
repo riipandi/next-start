@@ -1,0 +1,40 @@
+{
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "plugins": ["typescript", "react", "nextjs", "unicorn", "import", "jsx-a11y", "eslint", "oxc"],
+    "options": { "typeAware": true, "typeCheck": true },
+    "env": { "browser": true, "builtin": true },
+    "categories": { "correctness": "error", "suspicious": "error" },
+    "rules": {
+        "import/no-absolute-path": "allow",
+        "import/no-unassigned-import": "off",
+        "jsx-a11y/anchor-has-content": "off",
+        "jsx-a11y/click-events-have-key-events": "off",
+        "no-console": "off",
+        "no-debugger": "warn",
+        "no-empty": ["error", { "allowEmptyCatch": true }],
+        "no-unused-vars": ["error", { "args": "after-used", "ignoreRestSiblings": true }],
+        "react/jsx-key": "error",
+        "react/no-array-index-key": "warn",
+        "react/no-children-prop": "off",
+        "react/react-in-jsx-scope": "off",
+        "react/self-closing-comp": ["error", { "html": true, "component": true }],
+        "sort-imports": "off",
+        "typescript/no-explicit-any": "off",
+        "typescript/no-non-null-assertion": "off",
+        "typescript/triple-slash-reference": "allow"
+    },
+    "ignorePatterns": [
+        ".next",
+        ".open-next",
+        ".wrangler",
+        "out",
+        "dist",
+        "next-env.d.ts",
+        "cloudflare-env.d.ts",
+        "**/*.md",
+        "**/*.mdx",
+        "**/*.yml",
+        "**/*.yaml",
+        "/public/**"
+    ]
+}

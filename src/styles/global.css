@@ -3,7 +3,32 @@
 /* Uncomment this line to enable dark mode via a data-theme attribute */
 /* @variant dark (&:where([data-theme="dark"] *)); */
 
+/* Primary color tokens, taken from the Reshaped slate theme (oklch blue, hue 262.67). */
+/* @see: https://github.com/reshaped-ui/reshaped/blob/main/packages/reshaped/src/themes/slate/theme.css */
+:root {
+    --primary: oklch(0.55 0.24 262.67);
+    --primary-highlighted: oklch(0.495 0.24 262.67);
+    --primary-border: oklch(0.51 0.24 262.67);
+    --primary-foreground: oklch(0.52 0.24 262.67);
+    --on-primary: oklch(1 0 0);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: oklch(0.5498 0.192 262.67);
+        --primary-highlighted: oklch(0.5949 0.192 262.67);
+        --primary-border: oklch(0.6498 0.192 262.67);
+        --primary-foreground: oklch(0.75 0.204 262.67);
+    }
+}
+
 @theme inline {
+    --color-primary: var(--primary);
+    --color-primary-highlighted: var(--primary-highlighted);
+    --color-primary-border: var(--primary-border);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-on-primary: var(--on-primary);
+
     /* @see: https://github.com/tailwindlabs/tailwindcss/discussions/13410#discussioncomment-11928917 */
     --font-sans: var(--font-sans);
     --font-mono: var(--font-mono);
@@ -12,7 +37,7 @@
 @layer base {
     html,
     body {
-        @apply antialiased min-h-screen scroll-smooth;
+        @apply min-h-screen scroll-smooth antialiased;
     }
     pre,
     code {

@@ -94,9 +94,10 @@ NEXT_PUBLIC_BASE_URL=${CF_PAGES_URL}
 
 ## Development
 
-This project uses TypeScript for type checking, [Biome][biome] for code formatting
-and linting which is configured in [`biome.json`](./biome.json). It's recommended to get TypeScript
-set up for your editor and install an editor plugin (like the [VSCode Biome plugin][biome-vscode])
+This project uses TypeScript for type checking, [Oxlint][oxlint] for linting and [Oxfmt][oxfmt]
+for code formatting, configured in [`.oxlintrc.json`](./.oxlintrc.json) and
+[`.oxfmtrc.json`](./.oxfmtrc.json). It's recommended to get TypeScript
+set up for your editor and install an editor plugin (like the [VSCode Oxc extension][oxc-vscode])
 to get auto-formatting on saving and get a really great in-editor experience with type checking
 and auto-complete.
 
@@ -112,10 +113,11 @@ See the [license file](./LICENSE) for more information.
 <sub>🤫 Psst! If you like my work you can support me via [GitHub sponsors](https://github.com/sponsors/riipandi).</sub>
 
 <!-- link reference definition -->
-[biome]: https://biomejs.dev
-[biome-vscode]: https://marketplace.visualstudio.com/items?itemName=biomejs.biome
 [cf-pages]: https://developers.cloudflare.com/pages/platform/build-configuration
 [cf-workers]: https://workers.cloudflare.com
+[oxc-vscode]: https://marketplace.visualstudio.com/items?itemName=oxc.oxc-vscode
+[oxfmt]: https://oxc.rs/docs/guide/usage/formatter
+[oxlint]: https://oxc.rs/docs/guide/usage/linter
 [nextjs-docs]: https://nextjs.org/docs/getting-started
 [nextjs-metadata]: https://nextjs.org/blog/next-13-2#built-in-seo-support-with-new-metadata-api
 [nextjs-playground]: https://github.com/vercel/app-playground

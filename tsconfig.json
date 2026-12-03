@@ -27,7 +27,6 @@
         "tsBuildInfoFile": ".next/tsbuildinfo",
         "types": ["@cloudflare/workers-types"],
         "verbatimModuleSyntax": true,
-        "baseUrl": ".",
         "paths": {
             "#/*": ["./src/*"]
         }

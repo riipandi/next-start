@@ -9,7 +9,7 @@ export const errorStyles = tv({
       'absolute top-0 h-[40rem] w-full',
       'bg-gradient-to-b from-gray-100 via-transparent to-transparent dark:from-gray-900',
       'before:absolute before:inset-0 before:bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] before:from-gray-200/10 before:via-transparent before:to-transparent dark:before:from-gray-800/10',
-      'after:absolute after:inset-0 after:bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] after:from-blue-500/10 after:via-transparent after:to-transparent',
+      'after:absolute after:inset-0 after:bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] after:from-primary/10 after:via-transparent after:to-transparent',
     ],
     decorativeCode: [
       'pointer-events-none fixed inset-0 z-10 flex select-none',
@@ -33,17 +33,16 @@ export const errorStyles = tv({
     ],
     code: [
       'font-mono text-sm text-gray-800 dark:text-gray-200',
-      'selection:bg-blue-500/20 dark:selection:bg-blue-500/30',
+      'selection:bg-primary/20 dark:selection:bg-primary/30',
       'selection:text-gray-900 dark:selection:text-gray-100',
     ],
     actions: 'mt-10 flex items-center justify-center gap-x-4',
     primaryButton: [
-      'min-w-[140px] cursor-pointer rounded-md bg-blue-500 px-4 py-2.5 text-sm font-semibold text-white',
-      'hover:bg-blue-600 hover:shadow-lg hover:shadow-blue-500/20',
-      'dark:bg-blue-600 dark:hover:bg-blue-500 dark:hover:shadow-blue-400/20',
-      'focus:ring-2 focus:ring-blue-500/50 focus:ring-offset-2 focus:outline-none',
+      'min-w-[140px] cursor-pointer rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-on-primary',
+      'hover:bg-primary-highlighted hover:shadow-lg hover:shadow-primary/20',
+      'focus:ring-2 focus:ring-primary/50 focus:ring-offset-2 focus:outline-none',
       'focus:ring-offset-white dark:focus:ring-offset-gray-950',
-      'border border-blue-600 dark:border-blue-500',
+      'border border-primary-border',
       'transition-all duration-200',
     ],
     secondaryButton: [
