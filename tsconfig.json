@@ -25,7 +25,7 @@
         "strict": true,
         "target": "ES2022",
         "tsBuildInfoFile": ".next/tsbuildinfo",
-        "types": ["@cloudflare/workers-types/2023-07-01"],
+        "types": ["@cloudflare/workers-types"],
         "verbatimModuleSyntax": true,
         "baseUrl": ".",
         "paths": {

@@ -1,112 +1,100 @@
+import { Rocket } from 'lucide-react'
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import Link from '#/app/link'
+import pkg from '../../package.json'
 
 export const metadata: Metadata = {
-  title: {
-    absolute: `Next.js Tailwind Starter - A starter project for Next.js with Tailwind CSS and Typescript`,
-  },
+  title: { absolute: 'Next Start - Start simple, ship quickly' },
 }
+
+const features = [
+  ['App Router', 'Next.js with React 19 and TypeScript, ready for routes in src/app.'],
+  ['Tailwind CSS', 'Tailwind v4 utilities with tailwind-variants for reusable styles.'],
+  ['Dark Mode Built-In', 'Dark theme by default, set through data-theme on the html element.'],
+  ['Deploy Ready', 'Docker and Cloudflare Workers (OpenNext) configuration out of the box.'],
+]
+
+const quickStart = [
+  ['Edit', 'src/app/page.tsx', 'to customize the home page.'],
+  ['Add routes in', 'src/app', 'and tweak styles in src/styles/global.css.'],
+]
+
+const container = 'mx-auto w-full max-w-5xl px-6'
 
 export default function Page() {
   return (
-    <div className="container relative mx-auto h-full min-h-screen px-4 py-16">
-      <div className="flex min-h-[80vh] flex-col items-center justify-center space-y-12">
-        {/* Logo with floating animation */}
-        <div className="animate-float">
-          <Image
-            className="dark:invert"
-            src="/images/next.svg"
-            alt="Next.js logo"
-            width={220}
-            height={46}
-            priority
-          />
+    <div className="flex min-h-screen flex-col bg-white text-neutral-900 dark:bg-[#0c0c0c] dark:text-neutral-100">
+      <header className="border-b border-black/10 dark:border-white/10">
+        <div className={`${container} flex h-16 items-center gap-2 font-semibold`}>
+          <Rocket className="size-5 text-[#b5573a] dark:text-[#d9825f]" aria-hidden />
+          Next Start
         </div>
+      </header>
 
-        {/* Instructions with staggered fade-in */}
-        <ol className="max-w-xl space-y-4 text-left font-medium font-sans text-gray-700 tracking-wide dark:text-gray-300">
-          <li className="animate-fade-in">
-            Get started by editing
-            <code className="ml-2 inline-block rounded-sm bg-gradient-to-r from-gray-200/80 to-gray-100/80 px-2 py-0.5 font-medium text-gray-900 text-sm tracking-normal dark:from-gray-800 dark:to-gray-900 dark:text-gray-100">
-              src/app/page.tsx
-            </code>
-          </li>
-          <li className="animation-delay-200 animate-fade-in">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        {/* Action buttons with organic hover effect */}
-        <div className="-mt-1 flex flex-wrap justify-center gap-4">
+      <main className={`${container} flex flex-1 flex-col justify-center gap-16 py-24`}>
+        <section className="space-y-5">
+          <p className="text-xs font-medium tracking-widest text-[#b5573a] uppercase dark:text-[#d9825f]">
+            Next.js template
+          </p>
+          <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
+            Start simple, ship quickly.
+          </h1>
+          <p className="max-w-xl text-lg text-neutral-600 dark:text-neutral-400">
+            This starter keeps things light: the App Router, Tailwind CSS, and the essentials you
+            need to build from scratch.
+          </p>
           <Link
-            href="https://vercel.com/new/clone?repository-url=https://github.com/riipandi/next-start&project-name=next-start&repo-name=next-start&env=NEXT_PUBLIC_BASE_URL"
+            href="https://github.com/riipandi/next-start"
             newTab
+            className="inline-block rounded-md bg-[#b5573a] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#c8643f]"
           >
-            <Image
-              src="https://vercel.com/button"
-              className="h-9 w-auto transition-transform duration-300 ease-in-out hover:scale-105"
-              alt="Deploy with Vercel"
-              width={116}
-              height={36}
-            />
+            Get Source Code
           </Link>
-          <Link
-            href="https://deploy.workers.cloudflare.com/?url=https://github.com/riipandi/next-start"
-            newTab
-          >
-            <Image
-              src="https://deploy.workers.cloudflare.com/button"
-              className="h-9 w-auto transition-transform duration-300 ease-in-out hover:scale-105"
-              alt="Deploy to Cloudflare Workers"
-              width={170}
-              height={36}
-            />
-          </Link>
-        </div>
-      </div>
+        </section>
 
-      {/* Floating footer */}
-      <footer className="absolute right-0 bottom-0 left-0 py-12">
-        <div className="flex flex-wrap justify-center gap-12 text-gray-600 dark:text-gray-400">
-          {[
-            {
-              text: 'Learn Next.js',
-              icon: 'file',
-              href: 'https://nextjs.org/learn?utm_source=next-start&utm_medium=appdir-template-tw&utm_campaign=next-start',
-            },
-            {
-              text: 'Templates',
-              icon: 'window',
-              href: 'https://vercel.com/templates?framework=next.js&utm_source=next-start&utm_medium=appdir-template-tw&utm_campaign=next-start',
-            },
-            {
-              text: 'nextjs.org →',
-              icon: 'globe',
-              href: 'https://nextjs.org/?utm_source=next-start&utm_medium=appdir-template-tw&utm_campaign=next-start',
-            },
-          ].map(({ text, icon, href }) => (
-            <Link
-              key={text}
-              href={href}
-              className="group flex items-center gap-2 font-medium text-sm transition-colors duration-300 hover:text-gray-900 dark:hover:text-gray-200"
-              newTab
-            >
-              <Image
-                aria-hidden
-                src={`/images/${icon}.svg`}
-                className="transition-transform group-hover:scale-110"
-                alt={`${text} icon`}
-                width={16}
-                height={16}
-              />
-              <span className="relative after:absolute after:bottom-0 after:left-0 after:h-px after:w-0 after:bg-current after:transition-all group-hover:after:w-full">
-                {text}
-              </span>
-            </Link>
+        <Section title="What's inside">
+          {features.map(([label, text]) => (
+            <Row key={label} label={label}>
+              {text}
+            </Row>
           ))}
-        </div>
+        </Section>
+
+        <Section title="Quick start">
+          {quickStart.map(([label, code, text]) => (
+            <Row key={code} label={label}>
+              <code className="rounded bg-black/5 px-1.5 py-0.5 text-sm dark:bg-white/10">
+                {code}
+              </code>{' '}
+              {text}
+            </Row>
+          ))}
+        </Section>
+      </main>
+
+      <footer className={`${container} py-8 text-sm text-neutral-500`}>
+        © 2026 - v{pkg.version}
       </footer>
+    </div>
+  )
+}
+
+function Section({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <section>
+      <h2 className="mb-4 text-xl font-semibold">{title}</h2>
+      <dl className="divide-y divide-black/10 border-b border-black/10 dark:divide-white/10 dark:border-white/10">
+        {children}
+      </dl>
+    </section>
+  )
+}
+
+function Row({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div className="grid gap-1 py-4 text-sm sm:grid-cols-[1fr_2fr] sm:gap-8">
+      <dt className="text-neutral-600 dark:text-neutral-400">{label}</dt>
+      <dd>{children}</dd>
     </div>
   )
 }
